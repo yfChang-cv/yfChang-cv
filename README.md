@@ -6,4 +6,4 @@ PhD student @ **CASIA** (Institute of Automation, Chinese Academy of Sciences) �
 
 📫 `changyifan2023@ia.ac.cn`
 
-🎯 Open to **2028 summer internships** and full-time opportunities.
+🎯 Open to **2027 summer internships** and **2028 full-time** opportunities.
